@@ -1,0 +1,11 @@
+# Local database credentials
+src/main/resources/application.properties
+
+# Maven build output
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
